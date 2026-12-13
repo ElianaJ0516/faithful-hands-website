@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faithful Hands Cleaning Co. | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Faithful Hands Cleaning Co.</div>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p>We would love to serve you.</p>
+            <h1>Let's Connect</h1>
+            <p>Take the first step toward a cleaner home
+            and a more peaceful everyday life.</p>
+        </section>
+
+        <section class="content">
+            <h2>Request a Personalized Quote</h2>
+            <p>Tell us a little about your home and
+            the cleaning services you are interested in.</p>
+
+            <form id="quote-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                name="phone">
+
+                <label for="service">Cleaning Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>Standard Cleaning</option>
+                    <option>Deep Cleaning</option>
+                    <option>Move-In Cleaning</option>
+                    <option>Move-Out Cleaning</option>
+                    <option>Recurring Cleaning</option>
+                </select>
+
+                <label for="size">Approximate Home Size</label>
+                <select id="size" name="size" required>
+                    <option value="">Select home size</option>
+                    <option>Under 1,000 sq. ft.</option>
+                    <option>1,000 - 2,000 sq. ft.</option>
+                    <option>2,000 - 3,000 sq. ft.</option>
+                    <option>Over 3,000 sq. ft.</option>
+                </select>
+
+                <label for="message">Additional Information</label>
+                <textarea id="message" name="message"
+                rows="5" placeholder="Tell us about your cleaning needs..."></textarea>
+
+                <p>This is a demonstration form for a
+                university website project. Information
+                is not sent or stored.</p>
+
+                <button type="submit">Request a Quote</button>
+
+                <p id="confirmation" role="status"></p>
+
+            </form>
+        </section>
+
+        <section class="intro">
+            <h2>Our Service Area</h2>
+            <p>Proudly serving families throughout
+            the Tampa Bay area, Florida.</p>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <h3>Tampa</h3>
+                    <p>Residential cleaning services.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Lutz</h3>
+                    <p>Thoughtful care for local families.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Surrounding Areas</h3>
+                    <p>Contact us to discuss availability.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="hero">
+            <h2>Serving with Faith and Purpose</h2>
+            <p>Thank you for considering Faithful Hands
+            Cleaning Co. We look forward to helping you
+            create a home filled with comfort and peace.</p>
+
+            <a href="faq.html" class="button">
+                View Frequently Asked Questions
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Faithful Hands Cleaning Co.</p>
+        <p>Serving the Tampa Bay Area, Florida</p>
+        <p>&copy; 2026 Faithful Hands Cleaning Co.</p>
+    </footer>
+
+    <script>
+        document.getElementById("quote-form")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("confirmation").textContent =
+            "Thank you! Your demonstration form was completed successfully. No information was sent.";
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
